@@ -28,6 +28,18 @@ header h1 {
   margin-bottom: 10px;
 }
 
+.auth-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.auth-status {
+  font-size: 14px;
+}
+
 main {
   display: flex;
   flex-wrap: wrap;
@@ -164,6 +176,39 @@ button:hover {
   background-color: #3949ab;
 }
 
+.secondary-button {
+  background-color: #616161;
+}
+
+.secondary-button:hover {
+  background-color: #424242;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+}
+
 .message {
   margin-top: 20px;
   padding: 10px;
@@ -189,7 +234,7 @@ button:hover {
 }
 
 .hidden {
-  display: none;
+  display: none !important;
 }
 
 footer {
